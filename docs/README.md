@@ -54,10 +54,10 @@ flowchart LR
 2. 启动后端：
 
    ```powershell
-   python -m uvicorn app.main:app --host 127.0.0.1 --port 8001 --reload
+   python -m uvicorn app.main:app --host 127.0.0.1 --port 18001 --reload --reload-dir app
    ```
 
-   API 文档：<http://127.0.0.1:8001/docs>；健康检查：<http://127.0.0.1:8001/health>。
+   API 文档：<http://127.0.0.1:18001/docs>；健康检查：<http://127.0.0.1:18001/health>。
 
 3. 新开终端，启动前端：
 
@@ -67,7 +67,7 @@ flowchart LR
    npm run dev
    ```
 
-   打开 <http://localhost:3000>。前端默认连接 `http://127.0.0.1:8001`；若后端使用其他地址，在启动前设置 `NEXT_PUBLIC_API_URL`，并重启前端。
+   打开 <http://localhost:3000>。前端默认连接 `http://127.0.0.1:18001`；若后端使用其他地址，在启动前设置 `NEXT_PUBLIC_API_URL`，并重启前端。
 
 4. 扫码登录，先选择一个较小的收藏夹，点击“入库”，等待任务完成。随后可以试着询问“哪个视频讲了某个主题？”，或针对具体视频提问。要生成笔记草稿，在问题中写明已入库视频的 BV 号，并检查回答中的来源链接与原片段。
 
